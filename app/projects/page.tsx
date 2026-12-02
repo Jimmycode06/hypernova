@@ -8,7 +8,7 @@ import { Search } from "lucide-react";
 
 const allProjects = [
   {
-    title: "Hidaya",
+    title: "Naya",
     category: "iOS App • Education",
     description: "Learn the basics of Islam in French with short lessons, interactive exercises, and daily prayer times.",
     href: "/projects/hidaya",
