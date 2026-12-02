@@ -7,6 +7,12 @@ import { ArrowRight } from "lucide-react";
 
 const projects = [
   {
+    title: "Hidaya",
+    category: "iOS App • Education",
+    description: "Learn the basics of Islam in French with short lessons, interactive exercises, and daily prayer times.",
+    href: "/projects/hidaya",
+  },
+  {
     title: "Fluent AI",
     category: "iOS App • AI",
     description: "Build speaking confidence through realistic AI conversations, personalized feedback, and practice adapted to your level.",

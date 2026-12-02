@@ -8,6 +8,13 @@ import { Search } from "lucide-react";
 
 const allProjects = [
   {
+    title: "Hidaya",
+    category: "iOS App • Education",
+    description: "Learn the basics of Islam in French with short lessons, interactive exercises, and daily prayer times.",
+    href: "/projects/hidaya",
+    tags: ["Apps"],
+  },
+  {
     title: "Fluent AI",
     category: "iOS App • AI",
     description: "AI-powered language practice with realistic conversations, personalized corrections, and speaking progress adapted to every level.",
